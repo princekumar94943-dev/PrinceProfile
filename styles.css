@@ -1,0 +1,27 @@
+body {
+background: #f5f6fa;
+}
+.profile-card {
+border-radius: 20px;
+overflow: hidden;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.profile-header {
+background: linear-gradient(135deg, #1e3c72, #2a5298);
+color: #fff;
+padding: 40px 20px;
+}
+.profile-img {
+width: 140px;
+height: 140px;
+object-fit: cover;
+border-radius: 50%;
+border: 5px solid #fff;
+}
+.section-title {
+font-weight: 600;
+font-size: 20px;
+margin-bottom: 12px;
+border-left: 4px solid #2a5298;
+padding-left: 10px;
+}
